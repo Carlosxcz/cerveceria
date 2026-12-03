@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="pago.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <div class="menu container">
+            <a href="#"><img src="#" class="logo"></a>
+            <input type="checkbox" id="menu">
+            <label for="menu"><img src="fotos/menu.png" class="menu-icono"></label>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="#">Servicios</a></li>
+                    <li><a href="#">Producto</a></li>
+                    <li><a href="#">Contacto</a></li>
+                    <li><a href="pago.html">Pago</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <br>
+        <br>
+        <br>
+        <br>
+
+
+     <!-- SECCIÓN DE PAGOS CON TARJETA -->
+    <section class="payment-section container" id="pagos">
+        <h2 class="title">Pago con Tarjeta</h2>
+        <p class="payment-subtitle">Completa tu pedido de forma rápida y segura</p>
+
+        <div class="payment-wrapper">
+            <!-- Vista previa visual de la tarjeta -->
+            <div class="card-preview">
+                <div class="card-chip"></div>
+                <div class="card-number-display" id="display-number">#### #### #### ####</div>
+                <div class="card-details-display">
+                    <div>
+                        <span>Titular</span>
+                        <p id="display-name">NOMBRE DEL TITULAR</p>
+                    </div>
+                    <div>
+                        <span>Expira</span>
+                        <p id="display-expiry">MM/AA</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Formulario de pago -->
+            <form class="payment-form" id="payment-form">
+                <div class="input-group">
+                    <label for="card-name">Nombre en la tarjeta</label>
+                    <input type="text" id="card-name" placeholder="Ej. Carlos Nieto" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="card-number">Número de tarjeta</label>
+                    <input type="text" id="card-number" maxlength="19" placeholder="0000 0000 0000 0000" required>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-group">
+                        <label for="card-expiry">Fecha de expiración</label>
+                        <input type="text" id="card-expiry" maxlength="5" placeholder="MM/AA" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="card-cvv">CVV</label>
+                        <input type="password" id="card-cvv" maxlength="4" placeholder="123" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="card-amount">Total a pagar ($ MXN)</label>
+                    <input type="text" id="card-amount" value="$7.500.00" readonly>
+                </div>
+
+                <button type="submit" class="btn-1 btn-pay">Realizar Pago</button>
+                <p id="payment-message" class="payment-msg"></p>
+            </form>
+        </div>
+    </section>
+    
+</body>
+</html>l

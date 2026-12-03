@@ -1,0 +1,171 @@
+/* --- SECCIÓN DE PAGOS CON TARJETA --- */
+.payment-section {
+    padding: 80px 0 50px 0;
+}
+
+.payment-subtitle {
+    text-align: center;
+    color: #A0a0a0;
+    font-size: 18px;
+    margin-top: -25px;
+    margin-bottom: 45px;
+}
+
+.payment-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background-image: url(fotos/bg-p.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 40px;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Tarjeta visual con el degradado rojo de tu marca */
+.card-preview {
+    width: 360px;
+    height: 215px;
+    background: linear-gradient(90deg, #e70b25 0%, #900314 100%);
+    border: 1px solid #fdfdfd;
+    border-radius: 15px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #fdfdfd;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    flex-shrink: 0;
+}
+
+.card-chip {
+    width: 45px;
+    height: 32px;
+    background: linear-gradient(135deg, #fdfdfd 0%, #A0a0a0 100%);
+    border-radius: 6px;
+}
+
+.card-number-display {
+    font-size: 20px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin: 15px 0;
+}
+
+.card-details-display {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.card-details-display span {
+    font-size: 11px;
+    color: #fdfdfd;
+    opacity: 0.8;
+    display: block;
+}
+
+/* Formulario de tarjeta */
+.payment-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    color: #fdfdfd;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.input-group input {
+    padding: 12px 18px;
+    border-radius: 25px;
+    border: 1px solid #334;
+    background-color: #24252A;
+    color: #fdfdfd;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.input-group input::placeholder {
+    color: #A0a0a0;
+}
+
+.input-group input:focus {
+    border-color: #e70b25;
+}
+
+.input-row {
+    display: flex;
+    gap: 20px;
+}
+
+.input-row .input-group {
+    flex: 1;
+}
+
+.btn-pay {
+    border: 1px solid #fdfdfd;
+    background: linear-gradient(90deg, #e70b25 0%, #900314 100%);
+    color: #fdfdfd;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 10px;
+    text-transform: uppercase;
+}
+
+.btn-pay:hover {
+    background: linear-gradient(90deg, #f3031f 0%, #900314 100%);
+}
+
+.payment-msg {
+    font-size: 15px;
+    color: #95B52C;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Adaptación para pantallas medianas y móviles */
+@media (max-width: 991px) {
+    .payment-section {
+        padding: 30px;
+    }
+
+    .payment-wrapper {
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .card-preview {
+        width: 100%;
+        max-width: 340px;
+        height: 200px;
+    }
+
+    .payment-form {
+        width: 100%;
+    }
+
+    .input-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
